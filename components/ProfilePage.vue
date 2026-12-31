@@ -24,7 +24,10 @@ onBeforeUnmount(() => clearTimeout(copyTimer))
         <ProjectList :projects="profile.otherProjects" />
       </details>
     </template>
-    <div v-else-if="section === 'about'" class="about-content"><img v-if="profile.avatar" :src="profile.avatar" :alt="profile.name" class="about-avatar" /><div><p v-for="paragraph in profile.about" :key="paragraph">{{ paragraph }}</p><a v-if="profile.cv" :href="profile.cv" download class="primary-link"><Icon name="heroicons:arrow-down-tray" /> Tải CV</a><h2>Kỹ năng & công cụ</h2><div class="about-skills"><span v-for="skill in [...profile.skills, ...profile.tools]" :key="skill.name"><Icon :name="skill.icon" />{{ skill.name }}</span></div></div></div>
+    <div v-else-if="section === 'about'" class="about-content"><img v-if="profile.avatar" :src="profile.avatar" :alt="profile.name" class="about-avatar" /><div><p v-for="paragraph in profile.about" :key="paragraph">{{ paragraph }}</p><span class="document-downloads">
+        <a v-if="profile.cv" :href="profile.cv" download class="secondary-link"><Icon name="heroicons:arrow-down-tray" /> Tải CV</a>
+        <a v-if="profile.coverLetter" :href="profile.coverLetter" download class="secondary-link"><Icon name="heroicons:arrow-down-tray" /> Tải Cover Letter</a>
+      </span><h2>Kỹ năng & công cụ</h2><div class="about-skills"><span v-for="skill in [...profile.skills, ...profile.tools]" :key="skill.name"><Icon :name="skill.icon" />{{ skill.name }}</span></div></div></div>
     <div v-else-if="section === 'experience'" class="timeline">
       <h2 class="eyebrow">Dự án cá nhân</h2>
       <article>

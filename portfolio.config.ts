@@ -10,6 +10,7 @@ export default {
   status: "Sẵn sàng cho những cơ hội mới",
   avatar: "",
   cv: "/cv-pham-ngo-minh-dat.pdf",
+  coverLetter: "/cover-letter-pham-ngo-minh-dat.pdf",
   email: "phamngominhdat01@gmail.com",
   socials: [
     { label: "GitHub", icon: "mdi:github", url: "https://github.com/mynh19122003" },

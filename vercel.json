@@ -1,1 +1,41 @@
-{"headers":[{"source":"/cv-pham-ngo-minh-dat.pdf","headers":[{"key":"Content-Disposition","value":"attachment; filename=\"CV Pham Ngo Minh Dat.pdf\"; filename*=UTF-8''CV%20Ph%E1%BA%A1m%20Ng%C3%B4%20Minh%20%C4%90%E1%BA%A1t.pdf"},{"key":"Cache-Control","value":"public, max-age=0, must-revalidate"}]}],"version":2,"builds":[{"src":"package.json","use":"@vercel/static-build","config":{"distDir":".output/public","buildCommand":"npm run generate"}}]}
+{
+  "headers": [
+    {
+      "source": "/cv-pham-ngo-minh-dat.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"CV Pham Ngo Minh Dat.pdf\"; filename*=UTF-8''CV%20Ph%E1%BA%A1m%20Ng%C3%B4%20Minh%20%C4%90%E1%BA%A1t.pdf"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/cover-letter-pham-ngo-minh-dat.pdf",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"Thu ung tuyen Pham Ngo Minh Dat.pdf\"; filename*=UTF-8''Th%C6%B0%20%E1%BB%A9ng%20tuy%E1%BB%83n%20Ph%E1%BA%A1m%20Ng%C3%B4%20Minh%20%C4%90%E1%BA%A1t.pdf"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    }
+  ],
+  "version": 2,
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": ".output/public",
+        "buildCommand": "npm run generate"
+      }
+    }
+  ]
+}

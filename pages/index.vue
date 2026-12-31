@@ -30,7 +30,10 @@ useHead({ title: profile.name + ' | Portfolio' })
           <h1>{{ profile.name }}<span class="name-dot">.</span></h1>
           <p class="hero-role">{{ profile.role }}</p>
           <p class="hero-description">{{ profile.description }}</p>
-          <div class="hero-actions"><NuxtLink to="/me/repos" class="primary-link">Xem dự án <Icon name="heroicons:arrow-up-right" /></NuxtLink><a v-if="profile.cv" :href="profile.cv" download class="secondary-link"><Icon name="heroicons:arrow-down-tray" /> Tải CV</a></div>
+          <div class="hero-actions"><NuxtLink to="/me/repos" class="primary-link">Xem dự án <Icon name="heroicons:arrow-up-right" /></NuxtLink><span class="document-downloads">
+        <a v-if="profile.cv" :href="profile.cv" download class="secondary-link"><Icon name="heroicons:arrow-down-tray" /> Tải CV</a>
+        <a v-if="profile.coverLetter" :href="profile.coverLetter" download class="secondary-link"><Icon name="heroicons:arrow-down-tray" /> Tải Cover Letter</a>
+      </span></div>
           <div class="skill-group">
             <p>CÔNG NGHỆ & CÔNG CỤ</p>
             <div class="skills-marquee" tabindex="0" role="region" aria-label="Kỹ năng và công cụ">
