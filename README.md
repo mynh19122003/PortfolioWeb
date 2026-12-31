@@ -1,92 +1,25 @@
-# Pham Ngo Minh Dat — Portfolio Website
+# Phạm Ngô Minh Đạt · Portfolio
 
-A modern developer portfolio built with Next.js, TypeScript, React, and Tailwind CSS.
+[Website](https://portfolio-mynh.vercel.app/) · [Tải CV](https://portfolio-mynh.vercel.app/cv-pham-ngo-minh-dat.pdf)
 
-The website presents my professional experience, technical skills, selected GitHub projects, education, and contact information in English for job applications and technical recruitment.
+Dự án Nuxt 4, Vue 3 và Three.js. Dùng Node.js 22 và npm.
 
-## Features
+## Chạy trên máy
 
-- Responsive layout for desktop, tablet, and mobile
-- Modern dark UI with gradients and subtle animation
-- Smooth section navigation
-- Typewriter hero animation
-- Animated statistics
-- Mobile navigation menu
-- Loading animation
-- Professional experience section
-- Technology-focused skills section
-- Featured projects linked directly to GitHub
-- Recruitment-focused contact section
-
-## Sections
-
-1. **Home** — Professional introduction and role focus
-2. **About** — Background and education
-3. **Skills** — Frontend, mobile, backend, data, and integration technologies
-4. **Experience** — Professional development experience
-5. **Projects** — Selected real projects from my GitHub profile
-6. **Contact** — Email, phone, location, and GitHub
-
-## Featured Projects
-
-- Project Zomboid Server & Mod Manager
-- AppXemPhim — React Native Movie App
-- Photo Sharing App
-- Weather App Flutter
-- TheMode Frontend
-- Korean Restaurant Web Game
-
-More projects are available at:
-https://github.com/mynh19122003
-
-## Tech Stack
-
-- **Framework:** Next.js 15
-- **Language:** TypeScript
-- **UI:** React 19
-- **Styling:** Tailwind CSS 4
-- **Deployment:** Vercel-compatible
-
-## Project Structure
-
-\`\`\`text
-src/
-├── app/
-│   ├── favicon.ico
-│   ├── globals.css
-│   ├── layout.tsx
-│   └── page.tsx
-└── components/
-    ├── AnimatedCounter.tsx
-    ├── MobileMenu.tsx
-    ├── PageLoader.tsx
-    └── TypewriterEffect.tsx
-\`\`\`
-
-## Running Locally
-
-\`\`\`bash
-npm install
+```sh
+npm ci
 npm run dev
-\`\`\`
+```
 
-Open http://localhost:3000 in your browser.
+Chạy `npm run build` rồi `npm start` để kiểm tra bản dựng cục bộ.
 
-For a production build:
+## Cập nhật
 
-\`\`\`bash
-npm run build
-npm start
-\`\`\`
+- Nội dung cá nhân, liên hệ, dự án và kinh nghiệm nằm trong `portfolio.config.ts`.
+- Thay tệp `public/cv-pham-ngo-minh-dat.pdf` để cập nhật CV. Giữ tên này để các liên kết cũ tiếp tục hoạt động.
+- Kiểm tra nút **Tải CV** trên trang chủ và trang giới thiệu. Tên tệp tải xuống được đặt trong `vercel.json`.
+- Đưa thay đổi lên GitHub trước khi triển khai và kiểm tra bản xem trước trên Vercel. Sau khi phát hành, so sánh tệp tải từ trang chủ với bản trong kho.
 
-## Personal Information
+## Khôi phục
 
-**Pham Ngo Minh Dat**
-
-- Location: Ho Chi Minh City, Vietnam
-- Email: phamngominhdat1@gmail.com
-- GitHub: https://github.com/mynh19122003
-
-## License
-
-This project is intended as a personal portfolio. Source code may be adapted for personal or commercial use where appropriate.
+Nhánh `backup/pre-nuxt-2026-12-31` lưu phiên bản Next.js trước khi đồng bộ. Muốn khôi phục phiên bản Nuxt, chọn commit tương ứng trong lịch sử Git, tạo nhánh từ commit đó và kiểm tra bản xem trước trước khi hợp nhất.

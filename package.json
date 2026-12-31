@@ -1,27 +1,25 @@
 {
-  "name": "portfolio-web",
-  "version": "0.1.0",
+  "name": "my-portfolio",
   "private": true,
+  "license": "MIT",
+  "type": "module",
   "scripts": {
-    "dev": "next dev --turbopack",
-    "build": "next build",
-    "start": "next start",
-    "lint": "next lint"
+    "dev": "nuxt dev --host 127.0.0.1",
+    "build": "nuxt build",
+    "start": "node .output/server/index.mjs",
+    "generate": "nuxt generate"
+  },
+  "engines": {
+    "node": ">=22"
   },
   "dependencies": {
-    "react": "19.1.0",
-    "react-dom": "19.1.0",
-    "next": "15.4.5"
-  },
-  "devDependencies": {
-    "typescript": "^5",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "@tailwindcss/postcss": "^4",
-    "tailwindcss": "^4",
-    "eslint": "^9",
-    "eslint-config-next": "15.4.5",
-    "@eslint/eslintrc": "^3"
+    "nuxt": "4.2.1",
+    "vue": "3.5.25",
+    "three": "0.181.2",
+    "@nuxt/icon": "2.1.0",
+    "@nuxtjs/color-mode": "4.0.0",
+    "@iconify-json/heroicons": "1.2.3",
+    "@iconify-json/mdi": "1.2.3",
+    "@iconify-json/devicon": "1.2.51"
   }
 }
