@@ -50,9 +50,9 @@ export default {
     { name: "GitHub", icon: "mdi:github" },
   ],
   about: [
-    "Mình là Phạm Ngô Minh Đạt. Trong hai năm làm lập trình viên, mình phát triển website và ứng dụng di động với React, React Native và PHP.",
-    "Mình cũng có hai năm làm kinh doanh, từng tư vấn dịch vụ internet, camera và thiết kế website theo nhu cầu và ngân sách của khách hàng.",
-    "Trong chín tháng làm kỹ thuật viên camera, mình trực tiếp khảo sát, đi dây và chỉnh góc quay. Phần mình thích nhất là hướng dẫn khách tự xem lại video trên điện thoại.",
+    "Mình có hai năm phát triển web và ứng dụng di động với React, React Native và PHP.",
+    "Trong hai năm làm kinh doanh, mình tư vấn internet, camera và website theo ngân sách của khách.",
+    "Mình cũng có chín tháng trực tiếp lắp đặt camera, chỉnh góc quay và hướng dẫn khách xem lại video.",
   ],
   featuredProjects: [
     "aquora-thuy-san",

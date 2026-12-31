@@ -2,7 +2,7 @@
 import profile from '~/portfolio.config'
 const props = defineProps<{ section: 'about' | 'projects' | 'experience' | 'contact' }>()
 const titles = { about: 'Về mình', projects: 'Dự án', experience: 'Hành trình', contact: 'Liên hệ' }
-const descriptions = { about: 'Mình thích tìm hiểu khách hàng cần gì và giúp họ dùng sản phẩm dễ dàng hơn.', projects: 'Chín dự án trong CV của mình, theo mốc cập nhật.', experience: 'Từ phát triển phần mềm đến tư vấn dịch vụ và lắp đặt camera.', contact: 'Một ý tưởng hay thường bắt đầu từ một lời chào.' }
+const descriptions = { about: 'Mình là Phạm Ngô Minh Đạt.', projects: 'Chín dự án trong CV của mình, theo mốc cập nhật.', experience: 'Từ phát triển phần mềm đến tư vấn dịch vụ và lắp đặt camera.', contact: 'Một ý tưởng hay thường bắt đầu từ một lời chào.' }
 useHead(() => ({ title: titles[props.section] + ' | ' + profile.name }))
 const copied = ref(false)
 const copyError = ref(false)
