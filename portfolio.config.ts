@@ -50,9 +50,9 @@ export default {
     { name: "GitHub", icon: "mdi:github" },
   ],
   about: [
-    "Mình là Phạm Ngô Minh Đạt, hiện đang làm việc và học tập tại Thành Phố Hồ Chí Minh.",
-    "Mình quan tâm đến Fullstack Development và luôn tìm kiếm những cách mới để biến ý tưởng thành sản phẩm hữu ích.",
-    "Ngoài công việc, mình dành thời gian cho gaming, xem phim, và học thêm công nghệ mới.",
+    "Mình là Phạm Ngô Minh Đạt. Trong hai năm làm lập trình viên, mình phát triển website và ứng dụng di động với React, React Native và PHP.",
+    "Mình cũng có hai năm làm kinh doanh, từng tư vấn dịch vụ internet, camera và thiết kế website theo nhu cầu và ngân sách của khách hàng.",
+    "Trong chín tháng làm kỹ thuật viên camera, mình trực tiếp khảo sát, đi dây và chỉnh góc quay. Phần mình thích nhất là hướng dẫn khách tự xem lại video trên điện thoại.",
   ],
   featuredProjects: [
     "aquora-thuy-san",
